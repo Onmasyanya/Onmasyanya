@@ -2,10 +2,10 @@
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Onmasyanya&show_icons=true&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Onmasyanya&layout=compact&theme=tokyonight&hide_border=true" />
   </a>
 </p>
 

@@ -1,28 +1,6 @@
 ## Featured Project
 
-<p align="center">
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VANTHEX-Labs&repo=VANTHEX&show_owner=true&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://img.shields.io/github/stars/VANTHEX-Labs/VANTHEX?style=flat-square&color=bb9af7&logo=github" />
-  </a>
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://img.shields.io/github/forks/VANTHEX-Labs/VANTHEX?style=flat-square&color=bb9af7" />
-  </a>
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://img.shields.io/github/issues/VANTHEX-Labs/VANTHEX?style=flat-square&color=bb9af7" />
-  </a>
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://img.shields.io/github/license/VANTHEX-Labs/VANTHEX?style=flat-square&color=bb9af7" />
-  </a>
-  <a href="https://github.com/VANTHEX-Labs/VANTHEX">
-    <img src="https://img.shields.io/github/languages/count/VANTHEX-Labs/VANTHEX?style=flat-square&color=bb9af7" />
-  </a>
-</p>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Onmasyanya&show_icons=true&include_all_commits=true&theme=ocean_dark)](https://github-stats-extended.vercel.app/api?username=Onmasyanya&show_icons=true&include_all_commits=true&theme=ocean_dark)
 
 ## Technologies & Tools
 
